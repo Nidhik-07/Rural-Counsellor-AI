@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rural Counsellor AI</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #ffffff;
+    }
+    #root {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="root"></div>
+
+  <script>
+    const ibmHost = ["https://au-syd", "watson-orchestrate", "cloud", "ibm", "com"].join(".");
+    window.wxOConfiguration = {
+      orchestrationID: "be205c4be1964df5b4f97092a2dd9e6c_edebcf3a-2a28-4a25-8046-a9326d15f7f3",
+      hostURL: ibmHost,
+      rootElementID: "root",
+      showLauncher: false,
+      deploymentPlatform: "ibmcloud",
+      crn: "crn:v1:bluemix:public:watsonx-orchestrate:au-syd:a/be205c4be1964df5b4f97092a2dd9e6c:edebcf3a-2a28-4a25-8046-a9326d15f7f3::",
+      layout: {
+        form: "fullscreen-overlay"
+      },
+      chatOptions: {
+        agentId: "dcbf6322-1b4b-49c6-8d09-03caf22850aa"
+      }
+    };
+    setTimeout(function () {
+      const script = document.createElement('script');
+      script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+      script.addEventListener('load', function () {
+        wxoLoader.init();
+      });
+      document.head.appendChild(script);
+    }, 0);
+  </script>
+
+</body>
+</html>
