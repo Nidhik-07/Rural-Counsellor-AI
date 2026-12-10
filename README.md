@@ -6,7 +6,7 @@ An **IBM Granite-powered multilingual AI career counselling assistant** designed
 
 ## 🌟 Overview
 
-Students in rural India often lack access to structured career counselling, awareness of emerging job markets, and guidance on government skilling initiatives. **Rural Counsellor AI** bridges this gap by acting as a friendly, patient, and intelligent mentor. Supporting **English, Hindi, and Punjabi**, it evaluates a student's educational qualifications, interests, skills, financial constraints, and location to provide realistic, actionable career guidance in simple language.
+Students in rural India often lack access to structured career counselling, awareness of emerging job markets, and guidance on government skilling initiatives. **Rural Counsellor AI** bridges this gap by acting as a friendly, patient, and intelligent mentor. Supporting **English, Hindi, and Hinglish**, it evaluates a student's educational qualifications, interests, skills, financial constraints, and location to provide realistic, actionable career guidance in simple language.
 
 ### Core Capabilities
 * **Student Assessment:** Evaluates academic background, strengths, interests, location, and financial limitations without assuming access to expensive higher education.
